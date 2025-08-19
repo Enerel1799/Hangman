@@ -1,0 +1,73 @@
+#kbrdcon {
+  display: flex;
+  justify-content: center;
+  padding-top: 50px;
+}
+#keyboard {
+  width: 255px;
+}
+#Container {
+  display: flex;
+  justify-content: center;
+  flex-direction: column;
+}
+#wordcon {
+  display: flex;
+  justify-content: center;
+  padding-top: 100px;
+}
+#pic {
+  background-image: url(./0.jpg);
+  height: 350px;
+  width: 200px;
+  background-position: center;
+  background-size: cover;
+}
+#piccon {
+  display: flex;
+  justify-content: center;
+}
+#gameovertxt {
+  font-size: 70px;
+}
+#gameover {
+  height: 100vh;
+  width: 100vw;
+  position: absolute;
+  gap: 10px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: row;
+  background-color: rgba(0, 0, 0, 0.5);
+  left: 0;
+  top: 0;
+  visibility: hidden;
+}
+.rtrybtn {
+  height: 30px;
+  width: 75px;
+}
+#failshow {
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+  padding-top: 40px;
+}
+#youwin {
+  height: 100vh;
+  width: 100vw;
+  position: absolute;
+  gap: 10px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: row;
+  background-color: rgba(0, 0, 0, 0.5);
+  left: 0;
+  top: 0;
+  visibility: hidden;
+}
+#youwintxt {
+  font-size: 70px;
+}
